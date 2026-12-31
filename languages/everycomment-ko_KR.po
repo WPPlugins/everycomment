@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: EveryComment 1.1.0\n"
+"Report-Msgid-Bugs-To: https://everycomment.site\n"
+"POT-Creation-Date: 2026-12-31 15:45+0900\n"
+"PO-Revision-Date: 2026-12-31 15:45+0900\n"
+"Last-Translator: EveryComment\n"
+"Language-Team: Korean\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: everycomment\n"
+
+#: everycomment.php
+msgid "EveryComment"
+msgstr "EveryComment"
+
+#: everycomment.php
+msgid "EveryComment Comment Widget"
+msgstr "EveryComment 댓글 위젯"
+
+#: everycomment.php
+msgid "No need to paste a script. Pick a style below and the comment widget is added to each post automatically."
+msgstr "스크립트를 직접 붙여넣지 않아도 돼요. 아래에서 스타일을 고르면 글마다 댓글 위젯이 자동으로 붙어요."
+
+#: everycomment.php
+msgid "Enable"
+msgstr "사용"
+
+#: everycomment.php
+msgid "Show the comment widget on posts"
+msgstr "글에 댓글 위젯 표시"
+
+#: everycomment.php
+msgid "Widget style"
+msgstr "위젯 스타일"
+
+#: everycomment.php
+msgid "Pick the style that best matches your site background. Preview every style at everycomment.site/widget."
+msgstr "사이트 배경과 가장 잘 어울리는 스타일을 고르세요. 모든 스타일 미리보기는 everycomment.site/widget 에서 볼 수 있어요."
+
+#: everycomment.php
+msgid "Display mode"
+msgstr "표시 방식"
+
+#: everycomment.php
+msgid "Full thread (Disqus alternative)"
+msgstr "전체 댓글 (Disqus 대체)"
+
+#: everycomment.php
+msgid "Compact preview (2 comments + more)"
+msgstr "컴팩트 미리보기 (댓글 2개 + 더 보기)"
+
+#: everycomment.php
+msgid "Position"
+msgstr "위치"
+
+#: everycomment.php
+msgid "Below content"
+msgstr "본문 아래"
+
+#: everycomment.php
+msgid "Above content"
+msgstr "본문 위"
+
+#: everycomment.php
+msgid "Manual placement ([everycomment] shortcode)"
+msgstr "직접 배치 ([everycomment] 숏코드)"
+
+#: everycomment.php
+msgid "Post types"
+msgstr "글 종류"
+
+#: everycomment.php
+msgid "Accent color"
+msgstr "강조 색"
+
+#: everycomment.php
+msgid "Leave empty to use the style's default color. Use the #RRGGBB format."
+msgstr "비워 두면 스타일 기본색을 써요. #RRGGBB 형식으로 입력하세요."
+
+#: everycomment.php
+msgid "Hide branding"
+msgstr "브랜드 표시 제거"
+
+#: everycomment.php
+msgid "Hide the \"Comments by EveryComment\" link below the widget"
+msgstr "위젯 아래 \"댓글 EveryComment\" 링크를 숨겨요"
+
+#: everycomment.php
+msgid "Check your installation"
+msgstr "설치 확인"
+
+#: everycomment.php
+msgid "Save your settings, open any post and copy its URL to check below."
+msgstr "설정을 저장한 뒤 아무 글이나 열고, 주소를 복사해 아래에서 확인하세요."
+
+#: everycomment.php
+msgid "Settings"
+msgstr "설정"
+
+#: everycomment.php
+msgid "Live Margin"
+msgstr "라이브 마진"
+
+#: everycomment.php
+msgid "Ink"
+msgstr "잉크"
+
+#: everycomment.php
+msgid "Newsroom"
+msgstr "뉴스룸"
+
+#: everycomment.php
+msgid "Midnight"
+msgstr "미드나잇"
+
+#: everycomment.php
+msgid "Cobalt"
+msgstr "코발트"
+
+#: everycomment.php
+msgid "Forest"
+msgstr "포레스트"

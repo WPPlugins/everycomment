@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: EveryComment 1.1.0\n"
+"Report-Msgid-Bugs-To: https://everycomment.site\n"
+"POT-Creation-Date: 2026-12-31 15:45+0900\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: everycomment\n"
+
+#: everycomment.php
+msgid "EveryComment"
+msgstr ""
+
+#: everycomment.php
+msgid "EveryComment Comment Widget"
+msgstr ""
+
+#: everycomment.php
+msgid "No need to paste a script. Pick a style below and the comment widget is added to each post automatically."
+msgstr ""
+
+#: everycomment.php
+msgid "Enable"
+msgstr ""
+
+#: everycomment.php
+msgid "Show the comment widget on posts"
+msgstr ""
+
+#: everycomment.php
+msgid "Widget style"
+msgstr ""
+
+#: everycomment.php
+msgid "Pick the style that best matches your site background. Preview every style at everycomment.site/widget."
+msgstr ""
+
+#: everycomment.php
+msgid "Display mode"
+msgstr ""
+
+#: everycomment.php
+msgid "Full thread (Disqus alternative)"
+msgstr ""
+
+#: everycomment.php
+msgid "Compact preview (2 comments + more)"
+msgstr ""
+
+#: everycomment.php
+msgid "Position"
+msgstr ""
+
+#: everycomment.php
+msgid "Below content"
+msgstr ""
+
+#: everycomment.php
+msgid "Above content"
+msgstr ""
+
+#: everycomment.php
+msgid "Manual placement ([everycomment] shortcode)"
+msgstr ""
+
+#: everycomment.php
+msgid "Post types"
+msgstr ""
+
+#: everycomment.php
+msgid "Accent color"
+msgstr ""
+
+#: everycomment.php
+msgid "Leave empty to use the style's default color. Use the #RRGGBB format."
+msgstr ""
+
+#: everycomment.php
+msgid "Hide branding"
+msgstr ""
+
+#: everycomment.php
+msgid "Hide the \"Comments by EveryComment\" link below the widget"
+msgstr ""
+
+#: everycomment.php
+msgid "Check your installation"
+msgstr ""
+
+#: everycomment.php
+msgid "Save your settings, open any post and copy its URL to check below."
+msgstr ""
+
+#: everycomment.php
+msgid "Settings"
+msgstr ""
+
+#: everycomment.php
+msgid "Live Margin"
+msgstr ""
+
+#: everycomment.php
+msgid "Ink"
+msgstr ""
+
+#: everycomment.php
+msgid "Newsroom"
+msgstr ""
+
+#: everycomment.php
+msgid "Midnight"
+msgstr ""
+
+#: everycomment.php
+msgid "Cobalt"
+msgstr ""
+
+#: everycomment.php
+msgid "Forest"
+msgstr ""
